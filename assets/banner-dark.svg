@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Brayan Tirado — Full-Stack AI Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1222"/>
+      <stop offset="0.6" stop-color="#0F2140"/>
+      <stop offset="1" stop-color="#0B3B4F"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#grid)"/>
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
+    <text x="64" y="84" fill="#7DD3FC" font-size="18" font-weight="600" letter-spacing="4">FULL-STACK · AI · AUTOMATION</text>
+    <text x="64" y="148" fill="#F8FAFC" font-size="58" font-weight="800">Brayan Tirado</text>
+    <text x="64" y="196" fill="#CBD5E1" font-size="26">I turn hours of manual work into minutes —</text>
+    <text x="64" y="230" fill="#CBD5E1" font-size="26">with Python, TypeScript and AI, shipped to production.</text>
+    <rect x="64" y="252" width="220" height="4" rx="2" fill="url(#acc)"/>
+  </g>
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="808" y="54" width="148" height="88" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="882" y="100" fill="#38BDF8" font-size="34" font-weight="800">~20 h</text>
+    <text x="882" y="126" fill="#CBD5E1" font-size="14">saved per week</text>
+    <rect x="972" y="54" width="148" height="88" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="1046" y="100" fill="#34D399" font-size="34" font-weight="800">7 min</text>
+    <text x="1046" y="126" fill="#CBD5E1" font-size="14">was several hours</text>
+    <rect x="808" y="158" width="148" height="88" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="882" y="204" fill="#34D399" font-size="34" font-weight="800">1,077</text>
+    <text x="882" y="230" fill="#CBD5E1" font-size="14">automated tests</text>
+    <rect x="972" y="158" width="148" height="88" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="1046" y="204" fill="#38BDF8" font-size="34" font-weight="800">4</text>
+    <text x="1046" y="230" fill="#CBD5E1" font-size="14">systems in production</text>
+  </g>
+</svg>
