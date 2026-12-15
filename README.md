@@ -91,13 +91,41 @@ manage work orders. Includes failure scenarios and 17 automated tests.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🍔 Mappi Burgers — restaurant operating system
+**Lead developer of the demo · team of 2 · 42 merged pull requests.**
+
+Orders by QR at the table, cashier POS, waiter app, kitchen display with stage timers and alarms,
+role-based access with PIN, audit history and owner settings. Monorepo with shared packages,
+CI, code review on every PR and end-to-end tests of real restaurant flows.
+
+`TypeScript` `Hono` `Zod` `Drizzle` `React` `Astro` `Cloudflare` `Vitest` `Playwright`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎮 Finders Weepers — multiplayer 3D game
+**Steam party game for 2–8 players, built by a team of 2.**
+
+Strangers hunt for a random, ridiculous weapon; whoever finds it must eliminate players
+before time runs out, and eliminated players return as ghosts. I owned the world side:
+the audio system (mixer, 3D sound pool, event-driven sounds), gamepad-ready UI with live
+language switching, interactive hiding spots and the mansion level. Passed an internal
+3-PC online playtest.
+
+`Unity 6` `C#` `Netcode for GameObjects` `Steamworks` `URP`
+
+</td>
+</tr>
 </table>
 
 **More:** [SENA internship tracker](https://github.com/BrayanTirado/Etapa_Productiva) (Flask · PostgreSQL · Docker, role-based, deployed on my own VPS) ·
 a native iPhone app to practice English by voice with Gemini Live (SwiftUI, built in CI) ·
 [Android apps](https://github.com/BrayanTirado/Android_Studio) · [auto-repair shop system in Java](https://github.com/BrayanTirado/Servicio-Mec-nico).
 
-> The code for my products and client work lives in private repositories. I'm happy to walk through it live in an interview.
+> The code for my products, client work and team projects lives in private repositories. I'm happy to walk through it live in an interview.
 
 ---
 
@@ -112,7 +140,10 @@ a native iPhone app to practice English by voice with Gemini Live (SwiftUI, buil
   <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white">
   <img alt="Gemini" src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
   <img alt="Claude" src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white">
+  <img alt="Hono" src="https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white">
   <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
+  <img alt="Unity" src="https://img.shields.io/badge/Unity_6-000000?style=for-the-badge&logo=unity&logoColor=white">
 </p>
 
 **Frontend**
